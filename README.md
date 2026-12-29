@@ -1,21 +1,18 @@
-Hi, I'm Sidney,
-I'm a student working on robotics and web apps.
+## Hi, I'm Sidney 
 
+I'm a student building robotics projects and web apps.
 
-Currently working on solving procrastination for students. 
+### What I'm up to
+-  Currently working on solving procrastination for students
+-  Learning how options hedging affects the stock market
+-  Ask me about how AI impacts learning
 
-Learning about how Options Hedging affects the stock market.
+### Projects
+- **F1 2D Sim** — A full-season F1 team principal simulator with semi-realistic physics and to-scale maps.
+- **WARP** — An algorithm that estimates how much salt each road needs before a heavy winter storm arrives.
 
-Ask me about how AI impacts learning.
+### Tech Stack
+`TypeScript` `Python` `React` `Vite` `Supabase`
 
-My projects:
-
-F1 2D Sim: A full season F1 team principal simulator, with semi-realistic physics and scale maps.
-
-WARP: Algorithm that determines how much salt each road needs in heavy winter storms, before the storm arrives. 
-
-Tech Stack:
-Typescript, Vite, Supabase, Python, React
-
-AI Tools:
-Antigravity, Orca, Codex 
+### AI Tools
+`Antigravity` `Orca` `Codex`
