@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Sidney,
+I'm a student working on robotics and web apps. 
 
-<!--
-**sxia123/sxia123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently working on solving procrastination for students. 
+Learning about how Options Hedging affects the stock market.
+Ask me about how AI impacts learning.
 
-Here are some ideas to get you started:
+My projects:
+F1 2D Sim: A full season F1 team principal simulator, with semi-realistic physics and scale maps.
+WARP: Algorithm that determines how much salt each road needs in heavy winter storms, before the storm arrives. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack:
+Typescript, Vite, Supabase, Python, React
+
+AI Tools:
+Antigravity, Orca, Codex 
